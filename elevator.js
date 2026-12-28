@@ -41,8 +41,7 @@
     @param {Elevator} elevator
     @param {number|undefined} floorNumber
     */
-    // eslint-disable-next-line unicorn/no-useless-undefined
-    #updateDirectionIndicators(elevator, floorNumber = undefined) {
+    #updateDirectionIndicators(elevator, floorNumber) {
       const currentFloor = elevator.currentFloor()
 
       console.group(
