@@ -1,13 +1,14 @@
 export default class Elevator {
-  constructor() {
-    this.destinationQueue = []
-    /**
-    @type {Record<string, Function>}
-    */
-    this.eventHandlers = {}
-    this.goingUp = true
-    this.goingDown = true
-  }
+  destinationQueue = []
+
+  /**
+  @type {Record<string, Function>}
+  */
+  eventHandlers = {}
+
+  goingUp = true
+
+  goingDown = true
 
   /**
   @param {string} event

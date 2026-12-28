@@ -1,6 +1,7 @@
 class Floor {
+  eventHandlers = {}
+
   constructor(floorNumber) {
-    this.eventHandlers = {}
     this.floorNumber = floorNumber
   }
 
